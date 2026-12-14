@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local datasets and credentials
+*.csv
+*.parquet
+*.xlsx
+.env
+.env.*
+!.env.example
